@@ -20,14 +20,13 @@ body{
   background:radial-gradient(ellipse at 30% 20%,var(--bg) 0,var(--bg2) 75%);
   display:grid;place-items:center;font-family:"Outfit",system-ui,sans-serif;color:var(--ink);
 }
-.scene{width:var(--w);aspect-ratio:1.586;perspective:1400px;cursor:pointer;outline:none}
+.scene{width:var(--w);aspect-ratio:1.586;perspective:1400px;container-type:inline-size;cursor:pointer;outline:none}
 .card{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .scene:hover .card,.scene:focus-within .card,.scene.flipped .card{transform:rotateY(180deg)}
 .face{
   position:absolute;inset:0;border-radius:4.5% / 7%;overflow:hidden;
   backface-visibility:hidden;-webkit-backface-visibility:hidden;
   box-shadow:0 30px 60px -20px #000,0 2px 0 #ffffff14 inset,0 0 0 1px #ffffff12;
-  container-type:inline-size;
 }
 .front{
   background:
@@ -54,8 +53,8 @@ body{
 }
 .contactless{position:absolute;left:23.5cqw;top:30.5cqw;width:8cqw;opacity:.8}
 .number{
-  position:absolute;left:7cqw;right:7cqw;top:47cqw;
-  font-family:"Share Tech Mono",ui-monospace,monospace;font-size:7.2cqw;letter-spacing:.12em;
+  position:absolute;left:7cqw;right:7cqw;top:42cqw;
+  font-family:"Share Tech Mono",ui-monospace,monospace;font-size:5.8cqw;letter-spacing:.08em;white-space:nowrap;
   color:#ece7da;text-shadow:0 1px 0 #000,0 -1px 0 #fff3;
 }
 .meta{position:absolute;left:7cqw;right:7cqw;bottom:6.5cqw;display:flex;justify-content:space-between;align-items:flex-end}
